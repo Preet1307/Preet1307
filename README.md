@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hey CS Student here working on Full Stack applications, intrested in working on 3D Graphics and AIML stuff too.Looking foreward to contribute on OSS as well :D 
+Hey CS Student here working on Full Stack applications, intrested in working on 3D Graphics and AIML stuff too. Looking foreward to contribute on OSS as well :D 
 
 
 ## 🌐 Socials:
